@@ -64,7 +64,7 @@ Desarrollo de proyectos personales para fortalecer conocimientos en Java, Spring
 ## 🎓 Formación académica
 
 - **Maestría en Ingeniería de Software** — Universidad de los Andes (En curso).
-- **Ingeniería de Sistemas**.
+- **Ingeniería de Sistemas** - Universidad Nacional Abierta y a Distancia (UNAD).
 
 ---
 
