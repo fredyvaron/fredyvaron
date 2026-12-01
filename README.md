@@ -1,36 +1,80 @@
-# Hola, Soy Fredy Varon
 
-Soy un colombiano de 27 años de edad amante de la tecnología y de la lectura, actualmente estoy enfocado en el desarrollo web full stack, metodologías agiles, y a aprender nuevas tecnologías.
- Mi pasión por la  programación viene desde la escuela, soy un técnico profesional en soluciones web, obtuve una certificación de desarrollador web full stack, estoy cursando actualmente la carrera de ingeniería de sistemas, quiero compartir mis habilidades y aportar a cualquier proyecto donde pueda adquirir nuevos y probar mis conocimientos.¡ ¡ Gracias !!
- 
-## 🛠 Skills
+# ¡Hola! Soy Fredy Varón 👋
 
+### Ingeniero de Sistemas | Backend Developer | Java & Spring Boot
 
-<p align="left">  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"> <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Unofficial_JavaScript_logo_2.svg/1024px-Unofficial_JavaScript_logo_2.svg.png" alt="javascript" width="40" height="40"/> </a> 
-<a href="https://www.w3.org/html/" target="_blank"> <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/HTML5_Badge.svg/600px-HTML5_Badge.svg.png" alt="html5" width="40" height="40"/> </a>
-<a href="https://www.w3schools.com/css/" target="_blank"> <img src="https://cdn4.iconfinder.com/data/icons/social-media-logos-6/512/121-css3-512.png" alt="css3" width="40" height="40"/> </a> 
-<a href="https://getbootstrap.com" target="_blank"> <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Bootstrap_logo.svg/1024px-Bootstrap_logo.svg.png" alt="bootstrap" width="40" height="40"/> </a> 
-<a href="https://reactjs.org/" target="_blank"> <img src="https://seeklogo.com/images/R/react-logo-7B3CE81517-seeklogo.com.png" alt="react" width="40" height="40"/> </a> 
-<a href="https://reactnative.dev/" target="_blank"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> 
-<a href="https://redux.js.org" target="_blank"> <img src="https://seeklogo.com/images/R/redux-logo-9CA6836C12-seeklogo.com.png" alt="redux" width="40" height="40"/> 
+Ingeniero de Sistemas con más de 2 años de experiencia en desarrollo y mantenimiento de aplicaciones empresariales, principalmente en los sectores financiero y educativo.
 
-<a href="https://nodejs.org" target="_blank"> <img src="https://cdn.pixabay.com/photo/2015/04/23/17/41/node-js-736399_960_720.png" alt="nodejs" height="40"/> </a>
-<a href="https://expressjs.com" target="_blank"> <img src="https://i.cloudup.com/zfY6lL7eFa-3000x3000.png" alt="express" height="40"/> </a> 
-<a href="https://git-scm.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> 
-<a href="https://www.postgresql.org" target="_blank"> <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Postgresql_elephant.svg/1200px-Postgresql_elephant.svg.png" alt="postgresql" width="40" height="40"/> </a> 
-<a href="https://postman.com" target="_blank"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> 
+Actualmente trabajo en IDEARTECH, participando en el desarrollo de soluciones empresariales utilizando GeneXus 18, Java Generator, SQL e integración de servicios.
 
+Soy estudiante de la **Maestría en Ingeniería de Software en la Universidad de los Andes**, donde continúo fortaleciendo mis conocimientos en arquitectura de software, patrones de diseño, microservicios y buenas prácticas de ingeniería.
 
- ## Tech Stack
+Me interesa construir soluciones escalables, aprender nuevas tecnologías y seguir creciendo como desarrollador Backend.
 
-**Client:** React, Redux, Bootstarp, Javascript
+---
 
-**Server:** Node, Express, Sequalize
+## 🚀 Tecnologías y herramientas
 
+### Backend
+- Java
+- Spring Boot
+- Spring Security
+- Hibernate / JPA
+- APIs REST
+- GeneXus 18
 
-## 🔗 Links
+### Bases de datos
+- PostgreSQL
+- SQL
+- Modelado y gestión de bases de datos relacionales
 
-[![linkedin](https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
+### Herramientas y tecnologías
+- Git y GitHub
+- Maven
+- Docker
+- JWT
+- Postman
 
+### Otros conocimientos
+- JavaScript
+- React
+- Node.js
+- Swift / SwiftUI
 
+---
 
+## 💻 Proyectos destacados
+
+### 📋 Portapapeles para macOS
+Aplicación de escritorio desarrollada con Swift y SwiftUI para mejorar la gestión del portapapeles en macOS.
+
+- Interfaz nativa con SwiftUI.
+- Persistencia de información con SwiftData.
+- Integración con funcionalidades propias de macOS.
+
+🔗 [Ver repositorio](https://github.com/fredyvaron/portapapeles-macos)
+
+### ☕ Proyectos Backend con Java
+Desarrollo de proyectos personales para fortalecer conocimientos en Java, Spring Boot, persistencia de datos, autenticación y arquitectura de aplicaciones.
+
+🔗 [Explorar mis repositorios](https://github.com/fredyvaron?tab=repositories)
+
+---
+
+## 🎓 Formación académica
+
+- **Maestría en Ingeniería de Software** — Universidad de los Andes (En curso).
+- **Ingeniería de Sistemas**.
+
+---
+
+## 📫 Conectemos
+
+- 💼 LinkedIn: [Fredy Alberto Varón Guzmán](https://www.linkedin.com/in/fredyalbertovaronguzman/)
+- 🌐 Portafolio: [Ver portafolio](https://portafolio-ten-rho.vercel.app/)
+- 💻 GitHub: [@fredyvaron](https://github.com/fredyvaron)
+- 📧 Email: fredyalberbaron@hotmail.com
+
+---
+
+⭐ Siempre estoy aprendiendo, construyendo proyectos y explorando nuevas tecnologías.
